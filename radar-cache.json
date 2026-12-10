@@ -1,7 +1,76 @@
 {
-  "updated_at": "2026-12-07T06:58:47.488Z",
+  "updated_at": "2026-12-10T13:39:26.317Z",
   "categories": {
     "ดูฟรี": [
+      {
+        "id": "yt-yt-t9nJqyyhNKM",
+        "title": "หนังเต็มเรื่อง | องครักษ์ตระเวนราตรี | หนังกำลังภายใน หนังแฟนตาซี | พากย์ไทย HD",
+        "poster": "https://img.youtube.com/vi/t9nJqyyhNKM/hqdefault.jpg",
+        "duration": "1:26:11",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "ดูฟรี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-t9nJqyyhNKM",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-6-V5eDvhBd0",
+        "title": "หนังเต็มเรื่อง | กัปตันจีน | หนังดราม่า | พากย์ไทย HD",
+        "poster": "https://img.youtube.com/vi/6-V5eDvhBd0/hqdefault.jpg",
+        "duration": "1:27:41",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "ดูฟรี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-6-V5eDvhBd0",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-QqUbn4xqD14",
+        "title": "🔥 หนังแอ็กชันใหม่ 2026|เอเลี่ยนคลั่งหลุดควบคุม | พากย์ไทย HD",
+        "poster": "https://img.youtube.com/vi/QqUbn4xqD14/hqdefault.jpg",
+        "duration": "1:15:09",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "ดูฟรี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-QqUbn4xqD14",
+            "class": "btn-youtube"
+          }
+        ]
+      },
       {
         "id": "yt-yt-RWb1kjYDUZk",
         "title": "พากย์ไทย | สุสานเทพ The Warrior From Sky | ความรัก / แฟนตาซี  | iQIYI Movie Thai",
@@ -26,10 +95,10 @@
         ]
       },
       {
-        "id": "yt-yt-Qx-GTM6UZ64",
-        "title": "เต็มเรื่อง ศึกเมืองหรู่อัน (พากย์ไทย)",
-        "poster": "https://img.youtube.com/vi/Qx-GTM6UZ64/hqdefault.jpg",
-        "duration": "1:21:57",
+        "id": "yt-yt-Q-EWtdCqk0U",
+        "title": "【พากย์ไทย🔥】นักผจญภัยสาวบุกสุสานพันปี! แองเจลินา โจลีฝ่ากับดักมรณะ เปิดโปงความลับที่สาบสูญ! ⚔️💥",
+        "poster": "https://img.youtube.com/vi/Q-EWtdCqk0U/hqdefault.jpg",
+        "duration": "1:27:53",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -43,53 +112,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-Qx-GTM6UZ64",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-hkliGOe3Avw",
-        "title": "ลูกสาวมหาเศรษฐีถูกพรากทุกอย่าง วันกลับบ้านเธอไม่ขอความรัก แต่ขอทวงตำแหน่งทายาทคืน",
-        "poster": "https://img.youtube.com/vi/hkliGOe3Avw/hqdefault.jpg",
-        "duration": "1:44:39",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "ดูฟรี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-hkliGOe3Avw",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-HQbqi15K-oU",
-        "title": "หนังแอ๊คชั่นมันๆพากย์ไทยHDเต็มเรื่องแหกด่านจู่โจมสายฟ้าแลบHD",
-        "poster": "https://img.youtube.com/vi/HQbqi15K-oU/hqdefault.jpg",
-        "duration": "1:48:47",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "ดูฟรี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-HQbqi15K-oU",
+            "url": "https://www.youtube.com/watch?v=yt-Q-EWtdCqk0U",
             "class": "btn-youtube"
           }
         ]
@@ -118,10 +141,10 @@
         ]
       },
       {
-        "id": "yt-yt-CdkBbmCP2Qo",
-        "title": "CEO รวยที่สุดปลอมเป็นขอทานลองใจเมียบ้านนอก ที่ไหนได้เธอไม่รังเกียจ แถมดูแลเขาตลอดชีวิต!",
-        "poster": "https://img.youtube.com/vi/CdkBbmCP2Qo/hqdefault.jpg",
-        "duration": "1:04:48",
+        "id": "yt-yt-KK-Qw_1WNs8",
+        "title": "หนังเต็มเรื่อง | ปึงซีเง็ก ถล่มด่านมนุษย์ไม้เส้าหลิน | หนังจีนกำลังภายใน | พากย์ไทย 4K",
+        "poster": "https://img.youtube.com/vi/KK-Qw_1WNs8/hqdefault.jpg",
+        "duration": "1:28:34",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -135,16 +158,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-CdkBbmCP2Qo",
+            "url": "https://www.youtube.com/watch?v=yt-KK-Qw_1WNs8",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-t9nJqyyhNKM",
-        "title": "หนังเต็มเรื่อง | องครักษ์ตระเวนราตรี | หนังกำลังภายใน หนังแฟนตาซี | พากย์ไทย HD",
-        "poster": "https://img.youtube.com/vi/t9nJqyyhNKM/hqdefault.jpg",
-        "duration": "1:26:11",
+        "id": "yt-yt-TMg_Grsc7fA",
+        "title": "พากย์ไทย | นักล่าอสูร The exorcist | แอ็กชั่น / แฟนตาซี  | iQIYI Movie Thai",
+        "poster": "https://img.youtube.com/vi/TMg_Grsc7fA/hqdefault.jpg",
+        "duration": "1:18:38",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -158,16 +181,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-t9nJqyyhNKM",
+            "url": "https://www.youtube.com/watch?v=yt-TMg_Grsc7fA",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-nky86nI1Hi8",
-        "title": "พากย์ไทย | ด่านฮั่นสือกวน Last Frontier | แอ็กชั่น / อู๋เซี่ย / แฟนตาซี | iQIYI Movie Thai",
-        "poster": "https://img.youtube.com/vi/nky86nI1Hi8/hqdefault.jpg",
-        "duration": "1:10:43",
+        "id": "yt-yt-02fOyw4-pyA",
+        "title": "ขอทานอ่อนแอพลัดตกเขา ได้เทพสงครามถ่ายทอดวิชาหมอเทพ ก่อนทะลุเป็นหมอยาไร้พ่าย!",
+        "poster": "https://img.youtube.com/vi/02fOyw4-pyA/hqdefault.jpg",
+        "duration": "1:48:15",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -181,16 +204,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-nky86nI1Hi8",
+            "url": "https://www.youtube.com/watch?v=yt-02fOyw4-pyA",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-27XUnW0o1dM",
-        "title": "พากย์ไทย🎥โจรทะเลทรายบุกปล้นหมู่บ้าน! มือคุ้มกันขบวนสินค้าล้างแค้นเดือด กวาดล้างทั้งเผ่า! 💥🔥",
-        "poster": "https://img.youtube.com/vi/27XUnW0o1dM/hqdefault.jpg",
-        "duration": "1:21:08",
+        "id": "yt-yt-7WJR3PdrE80",
+        "title": "【พากย์ไทย】แบล็กวิโดว์แปลงร่างเป็นอาวุธจักรกล! ขับ B-2 บุกจีน ปะทะยอดมนุษย์สุดแกร่ง!",
+        "poster": "https://img.youtube.com/vi/7WJR3PdrE80/hqdefault.jpg",
+        "duration": "1:46:27",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -204,7 +227,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-27XUnW0o1dM",
+            "url": "https://www.youtube.com/watch?v=yt-7WJR3PdrE80",
             "class": "btn-youtube"
           }
         ]
@@ -233,10 +256,10 @@
         ]
       },
       {
-        "id": "yt-yt-icXUKs1Wzz8",
-        "title": "แม่สามีคือผู้มีพระคุณที่เคยช่วยชีวิตเธอ! เห็นเธอถูกกลั่นแกล้ง สะใภ้จึงลุกขึ้นสู้ทันที!",
-        "poster": "https://img.youtube.com/vi/icXUKs1Wzz8/hqdefault.jpg",
-        "duration": "1:24:07",
+        "id": "yt-yt-yqNSvAP64Jg",
+        "title": "ไอ้ไร้ค่าถูกโยนลงทะเล กลับได้วิชายุทธ์ที่สาบสูญไป 100 ปี กลายเป็นยอดฝีมือ!",
+        "poster": "https://img.youtube.com/vi/yqNSvAP64Jg/hqdefault.jpg",
+        "duration": "2:20:56",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -250,16 +273,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-icXUKs1Wzz8",
+            "url": "https://www.youtube.com/watch?v=yt-yqNSvAP64Jg",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-i9WTNW78bpE",
-        "title": "🔥 ภาพยนตร์แอ็กชันกำลังภายใน 2026 | จอมยุทธ์หญิงไร้เทียมทาน ปราบยอดนักฆ่าทั้งกองทัพ! | พากย์ไทย 4K 🎬",
-        "poster": "https://img.youtube.com/vi/i9WTNW78bpE/hqdefault.jpg",
-        "duration": "57:17",
+        "id": "yt-yt-kn-j6a0mYIE",
+        "title": "หนังพากย์ไทยเต็มเรื่อง | ไขปริศนาพระพุทธรูปกระดูกงูที่ซ่อนความลับสุดสะพรึง! | หนังจีน2026",
+        "poster": "https://img.youtube.com/vi/kn-j6a0mYIE/hqdefault.jpg",
+        "duration": "1:27:53",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -273,16 +296,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-i9WTNW78bpE",
+            "url": "https://www.youtube.com/watch?v=yt-kn-j6a0mYIE",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-doECy8KoAj4",
-        "title": "พากย์ไทย | ดาบแห่งการล้างแค้น The Vengeance | แอ็กชั่น / วิทยายุทธ์ | iQIYI Movie Thai",
-        "poster": "https://img.youtube.com/vi/doECy8KoAj4/hqdefault.jpg",
-        "duration": "1:21:01",
+        "id": "yt-yt-7Rrq2eeZp8I",
+        "title": "หนังน่าดูปี 2027🎬เทหารไล่ล่าตามมาทันเฉินหลง โดนซัดกระบวนท่าเดียวจอดสนิท!💥",
+        "poster": "https://img.youtube.com/vi/7Rrq2eeZp8I/hqdefault.jpg",
+        "duration": "1:24:35",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "ดูฟรี",
@@ -296,82 +319,36 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-doECy8KoAj4",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-sY90knZO--k",
-        "title": "หนุ่มจนถูกคู่หมั้นทรยศคิดกำจัด หารู้ไม่ว่าเขาคือทายาทหมื่นล้านที่พร้อมเอาคืนอย่างสาสม!",
-        "poster": "https://img.youtube.com/vi/sY90knZO--k/hqdefault.jpg",
-        "duration": "2:10:03",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "ดูฟรี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-sY90knZO--k",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-SvWBsUBaCzA",
-        "title": "หนังใหม่2025 HD ดูหนังชนโรง เต็มเรื่อง พากย์  ไทยชนโรง ตรงปก",
-        "poster": "https://img.youtube.com/vi/SvWBsUBaCzA/hqdefault.jpg",
-        "duration": "1:19:03",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "ดูฟรี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-SvWBsUBaCzA",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-omUROYSRI7I",
-        "title": "นึกว่าคุณหนูที่หายไปเป็นแค่สาวบ้านนอก รังแกตั้งแต่วันแรกที่กลับบ้าน ที่ไหนได้เธอคือเจ้าแม่นักฆ่า!",
-        "poster": "https://img.youtube.com/vi/omUROYSRI7I/hqdefault.jpg",
-        "duration": "1:48:05",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "ดูฟรี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-omUROYSRI7I",
+            "url": "https://www.youtube.com/watch?v=yt-7Rrq2eeZp8I",
             "class": "btn-youtube"
           }
         ]
       }
     ],
     "สารคดี": [
+      {
+        "id": "yt-yt-6pF4vvfXM-k",
+        "title": "ดินแดนที่เต็มไปด้วยเรื่องมหัศจรรย์เหนือความคาดหมาย | สารคดี สำรวจโลก ตอน ความลับแห่งออสเตรเลีย",
+        "poster": "https://img.youtube.com/vi/6pF4vvfXM-k/hqdefault.jpg",
+        "duration": "51:24",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-6pF4vvfXM-k",
+            "class": "btn-youtube"
+          }
+        ]
+      },
       {
         "id": "yt-yt-gz568QYzsrI",
         "title": "สารคดี เสน่ห์สัตวโลก ตอน Wild Slovakia เทือกเขาตัตรา",
@@ -391,29 +368,6 @@
           {
             "label": "▶ ดูฟรีบน YouTube",
             "url": "https://www.youtube.com/watch?v=yt-gz568QYzsrI",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-Ca99SrLQc-Q",
-        "title": "สารคดี สำรวจป่าเขตร้อนกับดินแดนสวรรค์ในออสเตรเลีย l สารคดีพากย์ไทย",
-        "poster": "https://img.youtube.com/vi/Ca99SrLQc-Q/hqdefault.jpg",
-        "duration": "36:20",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-Ca99SrLQc-Q",
             "class": "btn-youtube"
           }
         ]
@@ -442,10 +396,10 @@
         ]
       },
       {
-        "id": "yt-yt-6UsL26mKZAE",
-        "title": "ลิงพวกมันคล้ายมนุษย์มากกว่าที่คิด | สารคดี สำรวจโลก",
-        "poster": "https://img.youtube.com/vi/6UsL26mKZAE/hqdefault.jpg",
-        "duration": "51:30",
+        "id": "yt-yt-Ca99SrLQc-Q",
+        "title": "สารคดี สำรวจป่าเขตร้อนกับดินแดนสวรรค์ในออสเตรเลีย l สารคดีพากย์ไทย",
+        "poster": "https://img.youtube.com/vi/Ca99SrLQc-Q/hqdefault.jpg",
+        "duration": "36:20",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "สารคดี",
@@ -459,76 +413,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-6UsL26mKZAE",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-5IgkvwTL8Mw",
-        "title": "สารคดี สำรวจสัตว์ ทวีปอเมริกากลาง - อเมริกาใต้",
-        "poster": "https://img.youtube.com/vi/5IgkvwTL8Mw/hqdefault.jpg",
-        "duration": "42:53",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-5IgkvwTL8Mw",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-6pF4vvfXM-k",
-        "title": "ดินแดนที่เต็มไปด้วยเรื่องมหัศจรรย์เหนือความคาดหมาย | สารคดี สำรวจโลก ตอน ความลับแห่งออสเตรเลีย",
-        "poster": "https://img.youtube.com/vi/6pF4vvfXM-k/hqdefault.jpg",
-        "duration": "51:24",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-6pF4vvfXM-k",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-VJTGweyQvOw",
-        "title": "สารคดี ชีวิตสัตว์มหัศจรรย์ ตอน ฤดูหนาวของป่าในไอบีเรีย",
-        "poster": "https://img.youtube.com/vi/VJTGweyQvOw/hqdefault.jpg",
-        "duration": "34:02",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-VJTGweyQvOw",
+            "url": "https://www.youtube.com/watch?v=yt-Ca99SrLQc-Q",
             "class": "btn-youtube"
           }
         ]
@@ -580,10 +465,10 @@
         ]
       },
       {
-        "id": "yt-yt-FmxAybAv0AE",
-        "title": "สรวงสวรรค์ของสัตว์ป่า - น้ำตกวิกตอเรีย | สารคดี สำรวจโลก",
-        "poster": "https://img.youtube.com/vi/FmxAybAv0AE/hqdefault.jpg",
-        "duration": "21:13",
+        "id": "yt-yt-9YWmTpPyq74",
+        "title": "แห้งแล้ง เส้นแบ่งระหว่างความรอดและความตาย | สารคดี สำรวจโลก",
+        "poster": "https://img.youtube.com/vi/9YWmTpPyq74/hqdefault.jpg",
+        "duration": "1:09:07",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "สารคดี",
@@ -597,16 +482,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-FmxAybAv0AE",
+            "url": "https://www.youtube.com/watch?v=yt-9YWmTpPyq74",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-n0NcsaOxMhM",
-        "title": "สารคดีสัตว์โลก ตอนที่ 1 สัตว์ใต้ทะเล | พากย์ไทย [HD]",
-        "poster": "https://img.youtube.com/vi/n0NcsaOxMhM/hqdefault.jpg",
-        "duration": "42:40",
+        "id": "yt-yt--4IHgQzXby4",
+        "title": "ป่าฝนดึกดำบรรพ์ - บ้านของสัตว์ครึ่งหนึ่งของโลก| สารคดี สำรวจโลก",
+        "poster": "https://img.youtube.com/vi/-4IHgQzXby4/hqdefault.jpg",
+        "duration": "41:34",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "สารคดี",
@@ -620,16 +505,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-n0NcsaOxMhM",
+            "url": "https://www.youtube.com/watch?v=yt--4IHgQzXby4",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-WdvJX3HA0ZA",
-        "title": "เจาะลึกชีวิตโลมา ตอนที่ 1 | สารคดี สำรวจโลก",
-        "poster": "https://img.youtube.com/vi/WdvJX3HA0ZA/hqdefault.jpg",
-        "duration": "22:33",
+        "id": "yt-yt--ABDPZNt7hg",
+        "title": "มาดากัสการ์ โลกอีกใบของธรรมชาติ | สารคดี สำรวจโลก",
+        "poster": "https://img.youtube.com/vi/-ABDPZNt7hg/hqdefault.jpg",
+        "duration": "1:24:32",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "สารคดี",
@@ -643,76 +528,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-WdvJX3HA0ZA",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-yFCvYT2CQOY",
-        "title": "สารคดีสัตว์โลก ไอบีเรีย ประตูเชื่อมสองทวีป ดินแดนที่แอฟริกาบรรจบยุโรป",
-        "poster": "https://img.youtube.com/vi/yFCvYT2CQOY/hqdefault.jpg",
-        "duration": "38:52",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-yFCvYT2CQOY",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-8eUwLD2OxoU",
-        "title": "สารคดี ท่องโลกกว้าง พากย์ไทย",
-        "poster": "https://img.youtube.com/vi/8eUwLD2OxoU/hqdefault.jpg",
-        "duration": "49:22",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-8eUwLD2OxoU",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-LUJhDL5Iv9I",
-        "title": "ดินแดนสุดขอบโลก - เป็นไปได้อย่างไร ที่น้ำแข็งและไฟอยู่ในที่เดียวกัน! | สารคดี สำรวจโลก",
-        "poster": "https://img.youtube.com/vi/LUJhDL5Iv9I/hqdefault.jpg",
-        "duration": "20:44",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "สารคดี",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-LUJhDL5Iv9I",
+            "url": "https://www.youtube.com/watch?v=yt--ABDPZNt7hg",
             "class": "btn-youtube"
           }
         ]
@@ -736,6 +552,213 @@
           {
             "label": "▶ ดูฟรีบน YouTube",
             "url": "https://www.youtube.com/watch?v=yt-fKQlsx38y-8",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-gJSkr_H0oDc",
+        "title": "สถานที่มหัศจรรย์ทั่วโลก ที่เหมือนไม่ได้อยู่บนโลก | สารคดี 4K",
+        "poster": "https://img.youtube.com/vi/gJSkr_H0oDc/hqdefault.jpg",
+        "duration": "1:34:59",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-gJSkr_H0oDc",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-5IgkvwTL8Mw",
+        "title": "สารคดี สำรวจสัตว์ ทวีปอเมริกากลาง - อเมริกาใต้",
+        "poster": "https://img.youtube.com/vi/5IgkvwTL8Mw/hqdefault.jpg",
+        "duration": "42:53",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-5IgkvwTL8Mw",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-HTHcQAuLEvE",
+        "title": "สัตว์ขั้วโลก อยู่รอดได้อย่างไร ? | สารคดี สำรวจโลก",
+        "poster": "https://img.youtube.com/vi/HTHcQAuLEvE/hqdefault.jpg",
+        "duration": "1:08:08",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-HTHcQAuLEvE",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-Pty4zA5oPdg",
+        "title": "อาณาจักรที่จมหาย กับความลับใต้ผืนน้ำ | สารคดี สำรวจโลก",
+        "poster": "https://img.youtube.com/vi/Pty4zA5oPdg/hqdefault.jpg",
+        "duration": "48:15",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-Pty4zA5oPdg",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-xTlt2Srr8PE",
+        "title": "ฝนฉ่ำโลก |  A Day in the WILD",
+        "poster": "https://img.youtube.com/vi/xTlt2Srr8PE/hqdefault.jpg",
+        "duration": "50:41",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-xTlt2Srr8PE",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-XYqDDzAfPk4",
+        "title": "สารคดี I จักรวาลลึกลับ I ช่องพีเอสไอสาระดี 99 I PSI SARADEE 99 I สารคดีมีชีวิต",
+        "poster": "https://img.youtube.com/vi/XYqDDzAfPk4/hqdefault.jpg",
+        "duration": "44:16",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-XYqDDzAfPk4",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-otc8_nzk0ZY",
+        "title": "ล่าทอร์นาโด ภารกิจเสี่ยงตายเพื่อภาพที่โลกไม่เคยเห็น | สารคดี สำรวจโลก ท้าทายพายุทอร์นาโด",
+        "poster": "https://img.youtube.com/vi/otc8_nzk0ZY/hqdefault.jpg",
+        "duration": "52:13",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-otc8_nzk0ZY",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-o3Zr08KlLuo",
+        "title": "ทำไมจีนถึงสร้างสิ่งเหล่านี้? เบื้องหลังวิศวกรรมที่น่าเหลือเชื่อ! (4K)",
+        "poster": "https://img.youtube.com/vi/o3Zr08KlLuo/hqdefault.jpg",
+        "duration": "1:05:01",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-o3Zr08KlLuo",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-VJTGweyQvOw",
+        "title": "สารคดี ชีวิตสัตว์มหัศจรรย์ ตอน ฤดูหนาวของป่าในไอบีเรีย",
+        "poster": "https://img.youtube.com/vi/VJTGweyQvOw/hqdefault.jpg",
+        "duration": "34:02",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "สารคดี",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-VJTGweyQvOw",
             "class": "btn-youtube"
           }
         ]
@@ -766,29 +789,6 @@
         ]
       },
       {
-        "id": "yt-yt-97uFmLbkDq4",
-        "title": "[Full Movie] Back to the 90s [English Subtitle]",
-        "poster": "https://img.youtube.com/vi/97uFmLbkDq4/hqdefault.jpg",
-        "duration": "1:49:22",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-97uFmLbkDq4",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
         "id": "yt-yt-O6HDSYr2EIA",
         "title": "กองพันทหารเกณฑ์ ตอน แนวรักริมฟุตปาท (2539)  - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
         "poster": "https://img.youtube.com/vi/O6HDSYr2EIA/hqdefault.jpg",
@@ -807,6 +807,29 @@
           {
             "label": "▶ ดูฟรีบน YouTube",
             "url": "https://www.youtube.com/watch?v=yt-O6HDSYr2EIA",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-ZqA5sgRWRh4",
+        "title": "สยามสแควร์ (2527) - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
+        "poster": "https://img.youtube.com/vi/ZqA5sgRWRh4/hqdefault.jpg",
+        "duration": "1:42:09",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังไทย",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-ZqA5sgRWRh4",
             "class": "btn-youtube"
           }
         ]
@@ -835,29 +858,6 @@
         ]
       },
       {
-        "id": "yt-yt-MEtL8SVI2-M",
-        "title": "ปล้นลอยฟ้า (2528) - สรพงษ์ ชาตรี หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
-        "poster": "https://img.youtube.com/vi/MEtL8SVI2-M/hqdefault.jpg",
-        "duration": "1:42:50",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-MEtL8SVI2-M",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
         "id": "yt-yt-zZQirq5hAwc",
         "title": "วัลลี (2528) - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
         "poster": "https://img.youtube.com/vi/zZQirq5hAwc/hqdefault.jpg",
@@ -881,10 +881,10 @@
         ]
       },
       {
-        "id": "yt-yt-rTSpNb9A_Fk",
-        "title": "ดูหนัง Back To The 90s 2538 อัลเทอร์มาจีบ (FULL MOVIE)",
-        "poster": "https://img.youtube.com/vi/rTSpNb9A_Fk/hqdefault.jpg",
-        "duration": "1:51:18",
+        "id": "yt-yt-MEtL8SVI2-M",
+        "title": "ปล้นลอยฟ้า (2528) - สรพงษ์ ชาตรี หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
+        "poster": "https://img.youtube.com/vi/MEtL8SVI2-M/hqdefault.jpg",
+        "duration": "1:42:50",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -898,53 +898,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-rTSpNb9A_Fk",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-7_nb8BpJ1JY",
-        "title": "กองพันทหารเกณฑ์ (2527) - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
-        "poster": "https://img.youtube.com/vi/7_nb8BpJ1JY/hqdefault.jpg",
-        "duration": "1:41:51",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-7_nb8BpJ1JY",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-O9xAn3pUhgo",
-        "title": "หนังไทยยุคเก่า 🎬กลิ้งไว้ก่อน พ่อสอนไว้ (เต็มเรื่อง)",
-        "poster": "https://img.youtube.com/vi/O9xAn3pUhgo/hqdefault.jpg",
-        "duration": "1:40:26",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-O9xAn3pUhgo",
+            "url": "https://www.youtube.com/watch?v=yt-MEtL8SVI2-M",
             "class": "btn-youtube"
           }
         ]
@@ -973,10 +927,10 @@
         ]
       },
       {
-        "id": "yt-yt-J6-JDcQso3Y",
-        "title": "รักครั้งสุดท้าย (2524) - สรพงษ์ ชาตรี หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
-        "poster": "https://img.youtube.com/vi/J6-JDcQso3Y/hqdefault.jpg",
-        "duration": "1:32:13",
+        "id": "yt-yt-kA8D3MvqTrA",
+        "title": "ทอง 3 (เต็มเรื่อง)",
+        "poster": "https://img.youtube.com/vi/kA8D3MvqTrA/hqdefault.jpg",
+        "duration": "1:28:12",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -990,53 +944,7 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-J6-JDcQso3Y",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-XP8WqvtM9GE",
-        "title": "Live l ลูกสาวแม่ค้า l หนังไทยคลาสสิก l Boomerangshops",
-        "poster": "https://img.youtube.com/vi/XP8WqvtM9GE/hqdefault.jpg",
-        "duration": "1:48:31",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-XP8WqvtM9GE",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-WvohxbBP1KA",
-        "title": "ฝันติดไฟ หัวใจติดดิน | หนังไทยเต็มเรื่อง",
-        "poster": "https://img.youtube.com/vi/WvohxbBP1KA/hqdefault.jpg",
-        "duration": "1:58:02",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังไทย",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-WvohxbBP1KA",
+            "url": "https://www.youtube.com/watch?v=yt-kA8D3MvqTrA",
             "class": "btn-youtube"
           }
         ]
@@ -1065,10 +973,10 @@
         ]
       },
       {
-        "id": "yt-yt-BplBf96qZG0",
-        "title": "หนังไทย เต็มเรื่อง ยิงทิ้ง (2529) - สรพงศ์ ชาตรี - (Classic Film)",
-        "poster": "https://img.youtube.com/vi/BplBf96qZG0/hqdefault.jpg",
-        "duration": "1:20:52",
+        "id": "yt-yt-XP8WqvtM9GE",
+        "title": "Live l ลูกสาวแม่ค้า l หนังไทยคลาสสิก l Boomerangshops",
+        "poster": "https://img.youtube.com/vi/XP8WqvtM9GE/hqdefault.jpg",
+        "duration": "1:48:31",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -1082,7 +990,76 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-BplBf96qZG0",
+            "url": "https://www.youtube.com/watch?v=yt-XP8WqvtM9GE",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-J6-JDcQso3Y",
+        "title": "รักครั้งสุดท้าย (2524) - สรพงษ์ ชาตรี หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
+        "poster": "https://img.youtube.com/vi/J6-JDcQso3Y/hqdefault.jpg",
+        "duration": "1:32:13",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังไทย",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-J6-JDcQso3Y",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-WvohxbBP1KA",
+        "title": "ฝันติดไฟ หัวใจติดดิน | หนังไทยเต็มเรื่อง",
+        "poster": "https://img.youtube.com/vi/WvohxbBP1KA/hqdefault.jpg",
+        "duration": "1:58:02",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังไทย",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-WvohxbBP1KA",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-7_nb8BpJ1JY",
+        "title": "กองพันทหารเกณฑ์ (2527) - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
+        "poster": "https://img.youtube.com/vi/7_nb8BpJ1JY/hqdefault.jpg",
+        "duration": "1:41:51",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังไทย",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-7_nb8BpJ1JY",
             "class": "btn-youtube"
           }
         ]
@@ -1111,10 +1088,10 @@
         ]
       },
       {
-        "id": "yt-yt-6VXkLgSfY9k",
-        "title": "รักจัง | หนังไทยเต็มเรื่อง",
-        "poster": "https://img.youtube.com/vi/6VXkLgSfY9k/hqdefault.jpg",
-        "duration": "1:46:53",
+        "id": "yt-yt-BplBf96qZG0",
+        "title": "หนังไทย เต็มเรื่อง ยิงทิ้ง (2529) - สรพงศ์ ชาตรี - (Classic Film)",
+        "poster": "https://img.youtube.com/vi/BplBf96qZG0/hqdefault.jpg",
+        "duration": "1:20:52",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -1128,16 +1105,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-6VXkLgSfY9k",
+            "url": "https://www.youtube.com/watch?v=yt-BplBf96qZG0",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-ODYqc8aq6b8",
-        "title": "ภาพยนตร์ เพื่อนขีดเส้นใต้ Official [HD]",
-        "poster": "https://img.youtube.com/vi/ODYqc8aq6b8/hqdefault.jpg",
-        "duration": "1:56:06",
+        "id": "yt-yt-fS7b7q3AbUU",
+        "title": "นวลฉวี (2528) - หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
+        "poster": "https://img.youtube.com/vi/fS7b7q3AbUU/hqdefault.jpg",
+        "duration": "1:53:07",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -1151,16 +1128,16 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-ODYqc8aq6b8",
+            "url": "https://www.youtube.com/watch?v=yt-fS7b7q3AbUU",
             "class": "btn-youtube"
           }
         ]
       },
       {
-        "id": "yt-yt-Wp16cLO-YIM",
-        "title": "เจ้าพ่อทรหด (2535) - สรพงษ์ ชาตรี หนังไทยเก่า เต็มเรื่อง【โพชงฟิล์ม Pochong Film】",
-        "poster": "https://img.youtube.com/vi/Wp16cLO-YIM/hqdefault.jpg",
-        "duration": "1:22:16",
+        "id": "yt-yt-2ZurCnZRNPY",
+        "title": "หนังไทยแอ็คชั่น เรื่อง ล่าด่วนนรก (2529) - สรพงษ์ ชาตรี EP.1",
+        "poster": "https://img.youtube.com/vi/2ZurCnZRNPY/hqdefault.jpg",
+        "duration": "39:50",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังไทย",
@@ -1174,36 +1151,13 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-Wp16cLO-YIM",
+            "url": "https://www.youtube.com/watch?v=yt-2ZurCnZRNPY",
             "class": "btn-youtube"
           }
         ]
       }
     ],
     "หนังสงคราม": [
-      {
-        "id": "yt-yt-diKUPDX9Se4",
-        "title": "พากย์ไทย | ราชันนักรบ Ultimate Warrior | แอ็กชั่น / อาชญากรรม | iQIYI Movie Thai",
-        "poster": "https://img.youtube.com/vi/diKUPDX9Se4/hqdefault.jpg",
-        "duration": "1:23:12",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-diKUPDX9Se4",
-            "class": "btn-youtube"
-          }
-        ]
-      },
       {
         "id": "yt-yt-FRAxI2eiALI",
         "title": "【พากย์ไทย】หนังสงครามสุดมันส์! ทหารรับจ้างดวลปืนกองทัพรัฐบาล ศึกเดือดสาดกระสุน💥⚔️🔥",
@@ -1228,10 +1182,10 @@
         ]
       },
       {
-        "id": "yt-yt-RWb1kjYDUZk",
-        "title": "พากย์ไทย | สุสานเทพ The Warrior From Sky | ความรัก / แฟนตาซี  | iQIYI Movie Thai",
-        "poster": "https://img.youtube.com/vi/RWb1kjYDUZk/hqdefault.jpg",
-        "duration": "1:13:57",
+        "id": "yt-yt-diKUPDX9Se4",
+        "title": "พากย์ไทย | ราชันนักรบ Ultimate Warrior | แอ็กชั่น / อาชญากรรม | iQIYI Movie Thai",
+        "poster": "https://img.youtube.com/vi/diKUPDX9Se4/hqdefault.jpg",
+        "duration": "1:23:12",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังสงคราม",
@@ -1245,7 +1199,122 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-RWb1kjYDUZk",
+            "url": "https://www.youtube.com/watch?v=yt-diKUPDX9Se4",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt--YkunwGUNaQ",
+        "title": "【พากย์ไทย】ฝ่าห่ากระสุนนรก! ศัตรูปูพรมถล่ม กองกำลังอาสาปักหลักสู้ขาดใจ",
+        "poster": "https://img.youtube.com/vi/-YkunwGUNaQ/hqdefault.jpg",
+        "duration": "2:48:45",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt--YkunwGUNaQ",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-6-V5eDvhBd0",
+        "title": "หนังเต็มเรื่อง | กัปตันจีน | หนังดราม่า | พากย์ไทย HD",
+        "poster": "https://img.youtube.com/vi/6-V5eDvhBd0/hqdefault.jpg",
+        "duration": "1:27:41",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-6-V5eDvhBd0",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-O6c4AUqHuCQ",
+        "title": "【พากย์ไทย】ทาสผงาดเป็นแม่ทัพ! ศึกเดียวพลิกชีวิตสู่เกียรติยศ!",
+        "poster": "https://img.youtube.com/vi/O6c4AUqHuCQ/hqdefault.jpg",
+        "duration": "1:12:42",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-O6c4AUqHuCQ",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-YfmzAtWaYyE",
+        "title": "หนังพากย์ไทย | ปฏิบัติการแนวรบมรณะ Frontline Assault😲⚔️ | หนังจีน2026",
+        "poster": "https://img.youtube.com/vi/YfmzAtWaYyE/hqdefault.jpg",
+        "duration": "1:24:18",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-YfmzAtWaYyE",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-sANQVxZSLSo",
+        "title": "หนังแอ็คชั่น สงคราม พากษ์ไทยเต็มเรื่อง สนุกมันส์ๆ",
+        "poster": "https://img.youtube.com/vi/sANQVxZSLSo/hqdefault.jpg",
+        "duration": "2:14:26",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-sANQVxZSLSo",
             "class": "btn-youtube"
           }
         ]
@@ -1269,29 +1338,6 @@
           {
             "label": "▶ ดูฟรีบน YouTube",
             "url": "https://www.youtube.com/watch?v=yt-RWs4l-InocE",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt--BNYF8btWds",
-        "title": "หนังเต็มเรื่อง | ภารกิจกู้ชีพ | หนังสงคราม หนังแอคชั่น | พากย์ไทย HD",
-        "poster": "https://img.youtube.com/vi/-BNYF8btWds/hqdefault.jpg",
-        "duration": "1:06:37",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt--BNYF8btWds",
             "class": "btn-youtube"
           }
         ]
@@ -1343,10 +1389,10 @@
         ]
       },
       {
-        "id": "yt-yt-YfmzAtWaYyE",
-        "title": "หนังพากย์ไทย | ปฏิบัติการแนวรบมรณะ Frontline Assault😲⚔️ | หนังจีน2026",
-        "poster": "https://img.youtube.com/vi/YfmzAtWaYyE/hqdefault.jpg",
-        "duration": "1:24:18",
+        "id": "yt-yt-r5D9SY76WxI",
+        "title": "【พากย์ไทย】หน่วยรบพิเศษซุ่มซ่อนซากเมืองร้าง! รอคำสั่งล็อคเป้า ส่องหัวบดขยี้ศัตรูคาที่🎯💥",
+        "poster": "https://img.youtube.com/vi/r5D9SY76WxI/hqdefault.jpg",
+        "duration": "1:24:09",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังสงคราม",
@@ -1360,7 +1406,76 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-YfmzAtWaYyE",
+            "url": "https://www.youtube.com/watch?v=yt-r5D9SY76WxI",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt--BNYF8btWds",
+        "title": "หนังเต็มเรื่อง | ภารกิจกู้ชีพ | หนังสงคราม หนังแอคชั่น | พากย์ไทย HD",
+        "poster": "https://img.youtube.com/vi/-BNYF8btWds/hqdefault.jpg",
+        "duration": "1:06:37",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt--BNYF8btWds",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-a_vtZXgLVgc",
+        "title": "เทพสงครามกลับบ้าน ถูกแก๊งอันธพาลขวางทางหาเรื่อง ก่อนลงมือจนทั้งแก๊งคุกเข่าขอชีวิต!",
+        "poster": "https://img.youtube.com/vi/a_vtZXgLVgc/hqdefault.jpg",
+        "duration": "1:37:44",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-a_vtZXgLVgc",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-02fOyw4-pyA",
+        "title": "ขอทานอ่อนแอพลัดตกเขา ได้เทพสงครามถ่ายทอดวิชาหมอเทพ ก่อนทะลุเป็นหมอยาไร้พ่าย!",
+        "poster": "https://img.youtube.com/vi/02fOyw4-pyA/hqdefault.jpg",
+        "duration": "1:48:15",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "หนังสงคราม",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-02fOyw4-pyA",
             "class": "btn-youtube"
           }
         ]
@@ -1389,10 +1504,10 @@
         ]
       },
       {
-        "id": "yt-yt-9NWJXXJRCso",
-        "title": "【พากย์ไทย】ผู้ก่อการร้ายบุกหมู่บ้าน หน่วยรบพิเศษรวมพลเร็ว กวาดล้างสิ้น!",
-        "poster": "https://img.youtube.com/vi/9NWJXXJRCso/hqdefault.jpg",
-        "duration": "1:22:17",
+        "id": "yt-yt-0kFL4cuSjoU",
+        "title": "หนังสงคราม ,หนังบู๊ 2025 ⭐สงครามน้ำครั้งใหญ่⭐ หนังใหม่ 2025 หนังแอ๊คชั่นมันๆพากย์ไทย",
+        "poster": "https://img.youtube.com/vi/0kFL4cuSjoU/hqdefault.jpg",
+        "duration": "2:03:01",
         "starting_price": "ดูฟรี 0 บ.",
         "categories": [
           "หนังสงคราม",
@@ -1406,196 +1521,404 @@
         "sources": [
           {
             "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-9NWJXXJRCso",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-Zg2dZJsMxtc",
-        "title": "【พากย์ไทย】นักสู้โคตรโหดถล่มมือปืนแก๊งและนักฆ่าสาวสุดอันตราย! | แอ็กชันขั้นสุด",
-        "poster": "https://img.youtube.com/vi/Zg2dZJsMxtc/hqdefault.jpg",
-        "duration": "1:28:03",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-Zg2dZJsMxtc",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-nky86nI1Hi8",
-        "title": "พากย์ไทย | ด่านฮั่นสือกวน Last Frontier | แอ็กชั่น / อู๋เซี่ย / แฟนตาซี | iQIYI Movie Thai",
-        "poster": "https://img.youtube.com/vi/nky86nI1Hi8/hqdefault.jpg",
-        "duration": "1:10:43",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-nky86nI1Hi8",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-FvDL-4Urcqc",
-        "title": "【พากย์ไทย】หนังแอคชั่นสาดกระสุน! ทหารรับจ้าง ปะทะ กองทัพรัฐบาล.. ดวลเดือดกลางป่าดงดิบ!🔥⚔️💥",
-        "poster": "https://img.youtube.com/vi/FvDL-4Urcqc/hqdefault.jpg",
-        "duration": "1:24:09",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-FvDL-4Urcqc",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-HD2FxIufCxs",
-        "title": "ดูหนังใหม่ 2019 ตรงปก พากย์ไทย HD หนังที่ดีที่สุด",
-        "poster": "https://img.youtube.com/vi/HD2FxIufCxs/hqdefault.jpg",
-        "duration": "1:50:04",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-HD2FxIufCxs",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-MP1NVf4Wr98",
-        "title": "หนังใหม่2019 พากย์ไทย หนังทหารยิงสุดมัน",
-        "poster": "https://img.youtube.com/vi/MP1NVf4Wr98/hqdefault.jpg",
-        "duration": "1:01:17",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-MP1NVf4Wr98",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-FfN7wuUDoH0",
-        "title": "#หนังแอ๊คชั่นพากย์ไทย เต็มเรื่อง                #สงครามเดือด พลสุ่มยิง",
-        "poster": "https://img.youtube.com/vi/FfN7wuUDoH0/hqdefault.jpg",
-        "duration": "1:29:55",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-FfN7wuUDoH0",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-eTWDpZDcGxY",
-        "title": "ยุทธการยึดสมรภูมิเดือด 2 วูจิง  หนังใหม่ 2023 HD เต็มเรื่อง",
-        "poster": "https://img.youtube.com/vi/eTWDpZDcGxY/hqdefault.jpg",
-        "duration": "2:22:31",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-eTWDpZDcGxY",
-            "class": "btn-youtube"
-          }
-        ]
-      },
-      {
-        "id": "yt-yt-BsnH47rBNGw",
-        "title": "หนังใหม่ ตรงปก หนังสงคราม หนังแอ็คชั่นมันๆ พากย์ไทย HD",
-        "poster": "https://img.youtube.com/vi/BsnH47rBNGw/hqdefault.jpg",
-        "duration": "1:33:35",
-        "starting_price": "ดูฟรี 0 บ.",
-        "categories": [
-          "หนังสงคราม",
-          "ดูฟรี",
-          "YouTube"
-        ],
-        "specs": {
-          "resolution": "1080p / 720p HD",
-          "audio": "พากย์ไทย"
-        },
-        "sources": [
-          {
-            "label": "▶ ดูฟรีบน YouTube",
-            "url": "https://www.youtube.com/watch?v=yt-BsnH47rBNGw",
+            "url": "https://www.youtube.com/watch?v=yt-0kFL4cuSjoU",
             "class": "btn-youtube"
           }
         ]
       }
     ],
-    "อนิเมะ": []
+    "อนิเมะ": [
+      {
+        "id": "yt-yt-l1TXuOhD0GY",
+        "title": "[พากย์ไทย] งูไร้ค่าวิวัฒน์ไม่หยุด | เกิดใหม่เป็นงู สายฟาร์มเลเวลไม่รู้จบ",
+        "poster": "https://img.youtube.com/vi/l1TXuOhD0GY/hqdefault.jpg",
+        "duration": "2:00:23",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-l1TXuOhD0GY",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-wYaIMuE7SgQ",
+        "title": "Hotel Transylvania2 โรงแรมผี หนีไปพักร้อน2 พากย์ไทย เต็มเรื่อง",
+        "poster": "https://img.youtube.com/vi/wYaIMuE7SgQ/hqdefault.jpg",
+        "duration": "1:29:14",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-wYaIMuE7SgQ",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-RWb1kjYDUZk",
+        "title": "พากย์ไทย | สุสานเทพ The Warrior From Sky | ความรัก / แฟนตาซี  | iQIYI Movie Thai",
+        "poster": "https://img.youtube.com/vi/RWb1kjYDUZk/hqdefault.jpg",
+        "duration": "1:13:57",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-RWb1kjYDUZk",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-KQhvWIpBvFA",
+        "title": "หนังใหม่ 2025 เต็มเรื่อง พากย์ไทย ชนโรง ตำนานนักรบผู้พิทักษ์ดินแดนเวทมนตร์",
+        "poster": "https://img.youtube.com/vi/KQhvWIpBvFA/hqdefault.jpg",
+        "duration": "2:00:30",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-KQhvWIpBvFA",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-rAg7bA-Rnss",
+        "title": "หนังออนไลน์ | หนังการ์ตูนอนิเมชั่น |หนังการ์ตูน 9ศาสตรา | หนังการ์ตูนออนไลน์| พากย์ไทย",
+        "poster": "https://img.youtube.com/vi/rAg7bA-Rnss/hqdefault.jpg",
+        "duration": "1:46:00",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-rAg7bA-Rnss",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-uJkv0V0fB_o",
+        "title": "หนังสนุกมาก อภินิหารเวทย์มนตราสุดมหัศจรรย์ พากย์ไทยพันธมิตร ชัดแจ๋ว",
+        "poster": "https://img.youtube.com/vi/uJkv0V0fB_o/hqdefault.jpg",
+        "duration": "1:42:50",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-uJkv0V0fB_o",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-MBx4pwYUhI4",
+        "title": "อนิแมะ (พากย์ไทย) #1",
+        "poster": "https://img.youtube.com/vi/MBx4pwYUhI4/hqdefault.jpg",
+        "duration": "1:35:01",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-MBx4pwYUhI4",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-unW9gDO8VVo",
+        "title": "หนังใหม่ 2021 | ดูหนังชนโรง | ทอย สตอรี่ ภาค 4",
+        "poster": "https://img.youtube.com/vi/unW9gDO8VVo/hqdefault.jpg",
+        "duration": "1:57:24",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-unW9gDO8VVo",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-TbeyQLzyA78",
+        "title": "หนังการ์ตูนอนิเมชั่นใหม่ พากย์ไทย 2023 HD พากย์ไทยเต็มเรื่อง",
+        "poster": "https://img.youtube.com/vi/TbeyQLzyA78/hqdefault.jpg",
+        "duration": "1:32:52",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-TbeyQLzyA78",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-qdDkIWos1a8",
+        "title": "🔥ภาพยนตร์แอ็กชันภัยพิบัติ 2026 | กำเนิดใหม่อนาคอนด้ายักษ์ | พากย์ไทย HD เต็มเรื่อง 🎬",
+        "poster": "https://img.youtube.com/vi/qdDkIWos1a8/hqdefault.jpg",
+        "duration": "1:09:40",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-qdDkIWos1a8",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-C-k45Ma1-JM",
+        "title": "โรงแรมผีหนีไปพักร้อน | หนัง HD พากย์ไทย | หนังใหม่ 2014 เต็มเรื่อง",
+        "poster": "https://img.youtube.com/vi/C-k45Ma1-JM/hqdefault.jpg",
+        "duration": "1:21:59",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-C-k45Ma1-JM",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-64DqV7v9VyI",
+        "title": "หนังใหม่ [2020]  พากย์ไทย เต็มเรื่อง",
+        "poster": "https://img.youtube.com/vi/64DqV7v9VyI/hqdefault.jpg",
+        "duration": "1:04:48",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-64DqV7v9VyI",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-pje6PNbgc_U",
+        "title": "การ์ตูนอนิเมชั่น เต็มเรื่อง พากย์ไทย - ภาพยนตร์การ์ตูนที่ดีที่สุด 2021",
+        "poster": "https://img.youtube.com/vi/pje6PNbgc_U/hqdefault.jpg",
+        "duration": "1:29:08",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-pje6PNbgc_U",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-ZJGogUP0YMI",
+        "title": "หนังใหม่ 2021 |  การ์ตูนอนิเมชั่น | ไอซ์ เอจ 4 เจาะยุคน้ำแข็งมหัศจรรย์ กำเนิดแผ่นดินใหม่",
+        "poster": "https://img.youtube.com/vi/ZJGogUP0YMI/hqdefault.jpg",
+        "duration": "1:46:52",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-ZJGogUP0YMI",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-KDY-2l45I08",
+        "title": "มหาตำนานวีรบุรุษองครักษ์",
+        "poster": "https://img.youtube.com/vi/KDY-2l45I08/hqdefault.jpg",
+        "duration": "1:36:46",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-KDY-2l45I08",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-kByZ311peqg",
+        "title": "ภาพยนตร์การ์ตูน 2019 - ภาพยนตร์การ์ตูนที่ดีที่สุด 2019 - การ์ตูน อนิเมชั่น เต็มเรื่อง พากย์ไทย",
+        "poster": "https://img.youtube.com/vi/kByZ311peqg/hqdefault.jpg",
+        "duration": "1:36:23",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-kByZ311peqg",
+            "class": "btn-youtube"
+          }
+        ]
+      },
+      {
+        "id": "yt-yt-uovTJWDLtzo",
+        "title": "Disney’s Hexed มหัศจรรย์เวทมนตร์อลเวง | ตัวอย่างพากย์ไทย | 26 พฤศจิกายน ในโรงภาพยนตร์",
+        "poster": "https://img.youtube.com/vi/uovTJWDLtzo/hqdefault.jpg",
+        "duration": "2:18",
+        "starting_price": "ดูฟรี 0 บ.",
+        "categories": [
+          "อนิเมะ",
+          "ดูฟรี",
+          "YouTube"
+        ],
+        "specs": {
+          "resolution": "1080p / 720p HD",
+          "audio": "พากย์ไทย"
+        },
+        "sources": [
+          {
+            "label": "▶ ดูฟรีบน YouTube",
+            "url": "https://www.youtube.com/watch?v=yt-uovTJWDLtzo",
+            "class": "btn-youtube"
+          }
+        ]
+      }
+    ]
   }
 }
