@@ -25,20 +25,21 @@
   
  <!-- เมตาแท็กพื้นฐานและดักบอท Google -->
   <meta name="description" content="LNY Movie Radar เรดาร์ชี้เป้าสื่อบันเทิง หนังไทยคลาสสิก สารคดี อนิเมะ ดูฟรีถูกลิขสิทธิ์ เช็ครอบฉายโรงภาพยนตร์ พร้อมโปรโมชันตั๋วหนังและบัตรเติมเงิน">
+  <link rel="canonical" href="https://banjonk.github.io/LNY-Movie-Radar/">
   
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 
-  <!-- Schema.org สำหรับ Search Engine (JSON-LD) -->
+ <!-- Schema.org สำหรับ Search Engine (JSON-LD) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "LNY Movie Radar",
-    "url": "https://movie.lny.com",
+    "url": "https://banjonk.github.io/LNY-Movie-Radar/",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://movie.lny.com/?q={search_term_string}",
+      "target": "https://banjonk.github.io/LNY-Movie-Radar/?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   }
@@ -141,7 +142,7 @@
   
   <!-- กล่องข้อมูล SEO & ความปลอดภัยแบบ Accordion ยุบเก็บได้ (Googlebot อ่านได้ครบ 100%) -->
   <div style="max-width: 860px; margin: 15px auto 10px; padding: 0 10px;">
-    <details style="background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; overflow: hidden; cursor: pointer;">
+   <details open style="background: rgba(30, 41, 59, 0.7); border: 1px solid rgba(255, 255, 255, 0.1); border-radius: 12px; overflow: hidden; cursor: pointer;">
       <summary style="padding: 10px 15px; font-size: 0.9rem; color: #cbd5e1; display: flex; justify-content: space-between; align-items: center; user-select: none;">
         <span>ℹ️ <b>ศูนย์รวมข้อมูลภาพยนตร์</b> โปรตั๋วหนัง &amp; ชี้เป้าหนังดูฟรีถูกลิขสิทธิ์</span>
         <span style="font-size: 0.75rem; color: #38bdf8;">(คลิกอ่านรายละเอียด ▾)</span>
@@ -268,7 +269,12 @@
   <!-- 🎬 สารบัญหมวดหมู่ภาพยนตร์ & สื่อบันเทิง (Semantic SEO Directory) -->
   <!-- ============================================================== -->
   <section id="seoDirectoryHub" class="container seo-directory-wrapper" aria-labelledby="seo-heading">
-    <!-- ระบบ Auto-Run จะอ่าน archives.json มาสร้าง Semantic Tags ให้บอทอ่านตรงนี้อัตโนมัติ -->
+    <h2 id="seo-heading" style="font-size: 1.1rem; color: #f8fafc; margin-bottom: 12px;">
+      สารบัญหมวดหมู่ภาพยนตร์ &amp; สื่อบันเทิงถูกลิขสิทธิ์
+    </h2>
+    <!-- SEO_DATA_START -->
+    <!-- ระบบ GitHub Actions (scripts/build-seo.js) จะเอาข้อมูลจาก archives.json มาเขียนเป็น HTML ตรงนี้ -->
+    <!-- SEO_DATA_END -->
   </section>
 
   
